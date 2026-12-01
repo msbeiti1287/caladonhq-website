@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leadership | Caladon Capital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">Caladon Capital</a>
+      <button class="nav-toggle" aria-label="Open menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#focus">Investment Focus</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="leadership page-top" id="leadership">
+    <div class="container">
+      <a class="back-link" href="index.html">&larr; Back to Home</a>
+      <p class="section-label">Leadership</p>
+      <div class="leadership-grid">
+        <div class="leader">
+          <div class="leader-top-border"></div>
+          <img class="leader-photo" src="images/mo-sbeiti.jpg" alt="Mo Sbeiti">
+          <p class="leader-name">Mo Sbeiti</p>
+          <p class="leader-title">Operating Partner</p>
+          <p class="leader-bio">Mo leads investment strategy, acquisitions, capital formation, and business development across Caladon Capital's portfolio. His focus includes real estate development, healthcare platform growth, private investments, and strategic partnerships. He oversees the identification, underwriting, financing, and execution of opportunities across the Caladon ecosystem.</p>
+        </div>
+        <div class="leader">
+          <div class="leader-top-border"></div>
+          <img class="leader-photo" src="images/jason-barker.jpg" alt="Jason Barker">
+          <p class="leader-name">Jason Barker</p>
+          <p class="leader-title">Operating Partner</p>
+          <p class="leader-bio">Jason is an Operating Partner at Caladon Capital, active in deal sourcing, capital formation, and underwriting across the firm's portfolio. He works directly with Lubbock Matadors operations and personally co-invests alongside Caladon in select opportunities. Jason also leads clinical and practice operations at Quantum Wellness, a Caladon strategic investment partner, where he and Jared Carey serve as founding providers.</p>
+        </div>
+        <div class="leader">
+          <div class="leader-top-border"></div>
+          <img class="leader-photo" src="images/jared-carey.jpg" alt="Jared Carey">
+          <p class="leader-name">Jared Carey</p>
+          <p class="leader-title">Operating Partner</p>
+          <p class="leader-bio">Jared is an Operating Partner at Caladon Capital, active in deal sourcing, capital formation, and underwriting across the firm's portfolio. He works directly with Lubbock Matadors operations and personally co-invests alongside Caladon in select opportunities. Jared also leads clinical training and provider development at Quantum Wellness, where he and Jason Barker serve as founding providers.</p>
+        </div>
+        <div class="leader">
+          <div class="leader-top-border"></div>
+          <img class="leader-photo" src="images/rustin-klafka.jpg" alt="Rustin W. Klafka">
+          <p class="leader-name">Rustin W. Klafka</p>
+          <p class="leader-title">Leadership Partner</p>
+          <p class="leader-bio">Drawing on his background in performance training and mindset development, Rustin leads leadership development and training for staff across Caladon's investments and businesses. He works directly with the leadership team during deal discussions, helping pressure-test assumptions and guard against bias so decisions hold up to the same objective, criteria-driven standard the firm applies across its portfolio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">&copy; <span id="year"></span> Caladon Capital, LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', function() {
+      links.classList.toggle('open');
+    });
+    document.querySelectorAll('.nav-links a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        links.classList.remove('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

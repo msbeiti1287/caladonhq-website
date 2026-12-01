@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Caladon Capital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">Caladon Capital</a>
+      <button class="nav-toggle" aria-label="Open menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#focus">Investment Focus</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="portfolio page-top" id="portfolio">
+    <div class="container">
+      <a class="back-link" href="index.html">&larr; Back to Home</a>
+      <p class="section-label">Portfolio</p>
+      <p class="portfolio-intro">Caladon's portfolio reflects two distinct roles. In some ventures, we are the direct owner and operator. In others, we are a disciplined capital partner alongside operators we have selected and underwritten carefully.</p>
+      <div class="portfolio-list">
+        <div class="portfolio-entry">
+          <div class="portfolio-header">
+            <span class="portfolio-name">Real Estate</span>
+            <span class="portfolio-role">Directly owned and operated</span>
+          </div>
+          <p class="portfolio-desc">Commercial and medical office real estate in Lubbock, Texas, including completed acquisitions and active land development.</p>
+        </div>
+        <div class="portfolio-entry">
+          <div class="portfolio-header">
+            <span class="portfolio-name">Quantum Wellness</span>
+            <span class="portfolio-role">Strategic investment partner</span>
+          </div>
+          <p class="portfolio-desc">A chiropractic care platform operating in Lubbock, led by its founding providers. Quantum Wellness serves as the official medical provider of the Lubbock Matadors.</p>
+        </div>
+        <div class="portfolio-entry">
+          <div class="portfolio-header">
+            <span class="portfolio-name">FEA Companies</span>
+            <span class="portfolio-role">Directly owned and operated</span>
+          </div>
+          <p class="portfolio-desc">A workforce solutions and staffing operation providing valet and concierge services across Houston, Austin, and Dallas.</p>
+        </div>
+        <div class="portfolio-entry">
+          <div class="portfolio-header">
+            <span class="portfolio-name">Strategic Capital Positions</span>
+            <span class="portfolio-role">Selective, non-operated</span>
+          </div>
+          <p class="portfolio-desc">Select investments in energy, hyper data grids, chemical manufacturing, technology and software actively monitored with the same underwriting discipline applied across the platform.</p>
+        </div>
+        <div class="portfolio-entry">
+          <div class="portfolio-header">
+            <span class="portfolio-name">Lubbock Matadors</span>
+            <span class="portfolio-role">Minority ownership</span>
+          </div>
+          <p class="portfolio-desc">Caladon Capital is a minority owner of the Lubbock Matadors, a professional pathway soccer club competing in USL League Two, and works directly with club leadership on the acquisition and construction of a future stadium. Club leadership has expressed long-term intent to pursue USL League One status as part of this facility development, pending league approval.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">&copy; <span id="year"></span> Caladon Capital, LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', function() {
+      links.classList.toggle('open');
+    });
+    document.querySelectorAll('.nav-links a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        links.classList.remove('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

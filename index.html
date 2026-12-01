@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caladon Capital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">Caladon Capital</a>
+      <button class="nav-toggle" aria-label="Open menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#focus">Investment Focus</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Caladon Capital &nbsp;&bull;&nbsp; Real Asset Strategies</p>
+      <h1 class="hero-headline">Strategic Capital.<br>Enduring Value.</h1>
+      <p class="hero-body">Caladon Capital is a private investment firm focused on real asset strategies designed to create durable cash flow, strong risk-adjusted returns, and long-term value.</p>
+      <a href="#about" class="btn-outline">Our Approach</a>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="container">
+      <div class="values-grid">
+        <div class="value-item">
+          <p class="value-label">Disciplined</p>
+          <p class="value-desc">A thoughtful, criteria-driven approach to every opportunity.</p>
+        </div>
+        <div class="value-item">
+          <p class="value-label">Strategic</p>
+          <p class="value-desc">We identify assets where structure, timing, and execution create value.</p>
+        </div>
+        <div class="value-item">
+          <p class="value-label">Trusted</p>
+          <p class="value-desc">Long-term relationships built on alignment, integrity, and transparency.</p>
+        </div>
+        <div class="value-item">
+          <p class="value-label">Exclusive</p>
+          <p class="value-desc">Select opportunities for a focused group of aligned investors.</p>
+        </div>
+        <div class="value-item">
+          <p class="value-label">Enduring Value</p>
+          <p class="value-desc">Real assets selected for durable cash flow and long-term relevance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="focus" id="focus">
+    <div class="container">
+      <p class="section-label">Investment Focus</p>
+      <h2 class="section-headline">Real Assets. Real Advantage.</h2>
+      <p class="section-body">We deploy capital across two complementary models: direct ownership and operation of select assets, and disciplined capital partnerships in ventures we do not operate but actively underwrite and monitor.</p>
+      <div class="focus-grid">
+        <div class="focus-tile">Medical Office</div>
+        <div class="focus-tile">Land &amp; Development</div>
+        <div class="focus-tile">Energy &amp; Infrastructure</div>
+        <div class="focus-tile">Healthcare Operations</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-col">
+          <p class="section-label">About Caladon</p>
+          <h3 class="col-headline">Built for Alignment</h3>
+          <p class="col-body">Caladon Capital operates with a boutique, relationship-led model. Across our direct holdings, we bring hands-on ownership, operational oversight, and long-term capital discipline. Where we partner with operators rather than run the asset ourselves, we apply the same underwriting rigor and remain closely engaged through active monitoring and aligned incentives.</p>
+        </div>
+        <div class="about-col">
+          <p class="section-label">Investment Philosophy</p>
+          <h3 class="col-headline">Selective by Design</h3>
+          <p class="col-body">We are not built to chase volume. Our strategy centers on select real asset and operating business investments with clear downside protection, practical value creation, and long-term wealth creation. Whether we are the operator or a disciplined capital partner, every position is chosen with the same criteria-driven process.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <p class="section-label">Inquiries</p>
+      <p class="contact-body">For questions about Caladon Capital and its portfolio, reach out directly.</p>
+      <a href="mailto:info@caladonhq.com" class="contact-email">info@caladonhq.com</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">&copy; <span id="year"></span> Caladon Capital, LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', function() {
+      links.classList.toggle('open');
+    });
+    document.querySelectorAll('.nav-links a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        links.classList.remove('open');
+      });
+    });
+  </script>
+
+</body>
+</html>
